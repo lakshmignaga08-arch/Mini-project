@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Explore India</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f7f7;
+}
+
+header {
+    background: #064e50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #023638;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.page {
+    display: none;
+    text-align: center;
+    padding: 30px 15px;
+    min-height: 400px;
+}
+
+.page:target {
+    display: block;
+}
+
+body:not(:has(.page:target)) #home {
+    display: block;
+}
+
+.hero {
+    background: linear-gradient(#0006,#0006),
+    url("https://images.unsplash.com/photo-1548013146-72479768bada");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 15px;
+    border-radius: 12px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffb703;
+    color: black;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.card {
+    display: inline-block;
+    background: white;
+    width: 220px;
+    margin: 12px;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #aaa;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #064e50;
+}
+
+.info {
+    background: white;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+footer {
+    background: #023638;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media(max-width:600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        width: 85%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>EXPLORE INDIA</h1>
+    <p>Discover the Beauty of India</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#places">Places</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+
+<section id="home" class="page">
+    <div class="hero">
+        <h1>Explore The Incredible India</h1>
+        <p>Travel More, Explore More, Live More!</p>
+        <a href="#places" class="btn">Explore Now</a>
+    </div>
+</section>
+
+
+
+<section id="places" class="page">
+    <h2>Popular Destinations</h2>
+    <p>Explore the most beautiful places in India</p>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523">
+        <h3>Taj Mahal</h3>
+        <p>Beautiful monument in Agra</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944">
+        <h3>Kerala</h3>
+        <p>God's Own Country</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2">
+        <h3>Goa</h3>
+        <p>Beautiful beaches</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4">
+        <h3>Manali</h3>
+        <p>Wonderful mountains</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245">
+        <h3>Jaipur</h3>
+        <p>The Pink City</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa">
+        <h3>Ladakh</h3>
+        <p>Mountain adventure</p>
+    </div>
+
+</section>
+
+
+
+<section id="gallery" class="page">
+    <h2>Travel Gallery</h2>
+    <p>Beautiful memories of India</p>
+
+    <img src="https://images.unsplash.com/photo-1548013146-72479768bada" width="250" height="160">
+    <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944" width="250" height="160">
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4" width="250" height="160">
+    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2" width="250" height="160">
+    <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245" width="250" height="160">
+    <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa" width="250" height="160">
+</section>
+
+
+<section id="about" class="page">
+    <div class="info">
+        <h2>About Explore India</h2>
+        <p>Explore India is a travel and tourism website.</p>
+        <p>It helps people discover beautiful tourist destinations in India.</p>
+        <p>Our goal is to make every journey memorable.</p>
+    </div>
+</section>
+
+
+<section id="contact" class="page">
+    <div class="info">
+        <h2>Contact Us</h2>
+        <p>Email: exploreindia lakshmi08@gmail.com</p>
+        <p>Phone: 8978263095</p>
+        <p>Location: India</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Explore India | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+ 
